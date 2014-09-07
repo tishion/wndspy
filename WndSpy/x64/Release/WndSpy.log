@@ -1,0 +1,18 @@
+﻿Build started 2014/9/7 21:14:02.
+     1>Project "F:\Projects\Visual Studio\Projects\Visulal C++ Projects\WndSpy\WndSpy\WndSpy.vcxproj" on node 2 (build target(s)).
+     1>InitializeBuildStatus:
+         Creating "x64\Release\WndSpy.unsuccessfulbuild" because "AlwaysCreate" was specified.
+       ClCompile:
+         All outputs are up-to-date.
+         All outputs are up-to-date.
+       Link:
+         All outputs are up-to-date.
+         WndSpy.vcxproj -> F:\Projects\Visual Studio\Projects\Visulal C++ Projects\WndSpy\x64\Release\WndSpy.exe
+       FinalizeBuildStatus:
+         Deleting file "x64\Release\WndSpy.unsuccessfulbuild".
+         Touching "x64\Release\WndSpy.lastbuildstate".
+     1>Done Building Project "F:\Projects\Visual Studio\Projects\Visulal C++ Projects\WndSpy\WndSpy\WndSpy.vcxproj" (build target(s)).
+
+Build succeeded.
+
+Time Elapsed 00:00:00.15
